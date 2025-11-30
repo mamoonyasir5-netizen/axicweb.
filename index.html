@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title data-text="pageTitle">Axicweb - Innovate. Connect. Lead.</title>
+
+  <!-- stylesheet -->
+  <link rel="stylesheet" href="stylesheet.css">
+
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <!-- main script (defer) -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <div class="logo">Axicweb</div>
+
+      <nav class="nav-links">
+        <a href="#home" class="nav-link active" data-text="home">Home</a>
+        <a href="#services" class="nav-link" data-text="services">Services</a>
+        <a href="#about" class="nav-link" data-text="about">About Us</a>
+        <a href="#contact-cards" class="nav-link" data-text="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="hamburger" class="hamburger" aria-label="menu"><i class="fas fa-bars"></i></button>
+        <button id="lang-toggle" class="lang-toggle" data-text="switchLang">العربية</button>
+        <a href="#contact-cards" class="btn-outline" data-text="contactBtn">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <!-- full-screen network SVG as background -->
+      <div class="network-bg" aria-hidden="true">
+        <svg viewBox="0 0 1400 800" preserveAspectRatio="xMidYMid slice" class="network-bg-svg">
+          <g>
+            <!-- dots -->
+            <circle cx="140" cy="110" r="5" class="dot" />
+            <circle cx="320" cy="180" r="5" class="dot" />
+            <circle cx="520" cy="260" r="5" class="dot" />
+            <circle cx="760" cy="380" r="5" class="dot" />
+            <circle cx="980" cy="480" r="5" class="dot" />
+            <circle cx="1180" cy="560" r="5" class="dot" />
+            <!-- lines -->
+            <line x1="140" y1="110" x2="320" y2="180" class="line"/>
+            <line x1="320" y1="180" x2="520" y2="260" class="line"/>
+            <line x1="520" y1="260" x2="760" y2="380" class="line"/>
+            <line x1="760" y1="380" x2="980" y2="480" class="line"/>
+            <line x1="980" y1="480" x2="1180" y2="560" class="line"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h1 data-text="heroTitle">Innovate. Connect. Lead.</h1>
+          <p data-text="heroSubtitle">94% of businesses are desperately looking for AI help but have no idea where to start… AND… this is exactly how you can leverage the power of AI to cash in before this window closes…</p>
+          <div class="hero-cta">
+            <a href="#services" class="btn" data-text="learnMore">Learn More</a>
+            <a href="#form" class="btn-outline" data-text="formTitle">Get Started</a>
+          </div>
+        </div>
+
+        <!-- keep empty right area for layout symmetry (network is bg now) -->
+        <div class="hero-right" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services">
+      <div class="container">
+        <h2 data-text="servicesTitle">Our Services</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="icon-wrap"><i class="fas fa-robot"></i></div>
+            <h3 data-text="service1">AI Automation</h3>
+            <p data-text="service1Desc">Automate your tasks with smart workflows that boost productivity and save time.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon-wrap"><i class="fas fa-brain"></i></div>
+            <h3 data-text="service2">AI Agents</h3>
+            <p data-text="service2Desc">A 24/7 intelligent assistant that handles tasks, engages customers, and drives growth.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon-wrap"><i class="fas fa-code"></i></div>
+            <h3 data-text="service3">Web Design</h3>
+            <p data-text="service3Desc">Create stunning, modern websites tailored to your needs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM -->
+    <section id="form" class="form-section">
+      <div class="container">
+        <h2 data-text="formTitle">Tell Us About Your Business</h2>
+
+        <div class="multi-form">
+          <div class="progress-bar" aria-hidden="true"><div class="progress"></div></div>
+
+          <div class="form-steps">
+            <div class="form-step active" data-step="1">
+              <h4>Contact Information</h4>
+              <!-- removed data-text-placeholder here to avoid being overwritten -->
+              <input type="text" id="name" placeholder="Full Name" required />
+              <input type="tel" id="phone" placeholder="Phone Number" required />
+              <input type="email" id="email" placeholder="Email Address" required />
+              <div class="step-actions">
+                <button class="btn next-step" data-next="2" data-text="next">Next</button>
+              </div>
+            </div>
+
+            <div class="form-step" data-step="2">
+              <h4 data-text="question1">What is your position?</h4>
+              <div class="radio-group">
+                <label><input type="radio" name="position" value="CEO/Owner" /> CEO/Owner</label>
+                <label><input type="radio" name="position" value="Manager/Director" /> Manager/Director</label>
+                <label><input type="radio" name="position" value="Employee/Specialist" /> Employee/Specialist</label>
+                <label><input type="radio" name="position" value="Other" /> Other</label>
+              </div>
+              <div class="step-actions">
+                <button class="btn prev-step" data-prev="1" data-text="prev">Previous</button>
+                <button class="btn next-step" data-next="3" data-text="next">Next</button>
+              </div>
+            </div>
+
+            <div class="form-step" data-step="3">
+              <h4 data-text="question2">What is your business type?</h4>
+              <input type="text" id="businessType" data-text-placeholder="placeholder_q2" placeholder="Enter your business type" />
+              <div class="step-actions">
+                <button class="btn prev-step" data-prev="2" data-text="prev">Previous</button>
+                <button class="btn next-step" data-next="4" data-text="next">Next</button>
+              </div>
+            </div>
+
+            <div class="form-step" data-step="4">
+              <h4 data-text="question3">Do you have a background about AI?</h4>
+              <div class="radio-group">
+                <label><input type="radio" name="aiBackground" value="Yes" /> Yes</label>
+                <label><input type="radio" name="aiBackground" value="No" /> No</label>
+              </div>
+              <div class="step-actions">
+                <button class="btn prev-step" data-prev="3" data-text="prev">Previous</button>
+                <button class="btn next-step" data-next="5" data-text="next">Next</button>
+              </div>
+            </div>
+
+            <div class="form-step" data-step="5">
+              <h4 data-text="question4">What is the most time-consuming part of your daily operations?</h4>
+              <div class="radio-group vertical">
+                <label><input type="radio" name="timeConsuming" value="Customer Support/Inquiries" /> Customer Support/Inquiries</label>
+                <label><input type="radio" name="timeConsuming" value="Data Entry/Management" /> Data Entry/Management</label>
+                <label><input type="radio" name="timeConsuming" value="Content Creation/Marketing" /> Content Creation/Marketing</label>
+                <label><input type="radio" name="timeConsuming" value="Sales Follow-up/Lead Nurturing" /> Sales Follow-up/Lead Nurturing</label>
+                <label><input type="radio" name="timeConsuming" value="Other administrative tasks" /> Other administrative tasks</label>
+              </div>
+              <div class="step-actions">
+                <button class="btn prev-step" data-prev="4" data-text="prev">Previous</button>
+                <button class="btn next-step" data-next="6" data-text="next">Next</button>
+              </div>
+            </div>
+
+            <div class="form-step" data-step="6">
+              <h4 data-text="question5">What do you want to improve?</h4>
+              <div class="radio-group vertical">
+                <label><input type="radio" name="improvement" value="Increase Sales/Revenue" /> Increase Sales/Revenue</label>
+                <label><input type="radio" name="improvement" value="Reduce Operational Costs" /> Reduce Operational Costs</label>
+                <label><input type="radio" name="improvement" value="Improve Customer Satisfaction" /> Improve Customer Satisfaction</label>
+                <label><input type="radio" name="improvement" value="Increase Employee Productivity" /> Increase Employee Productivity</label>
+                <label><input type="radio" name="improvement" value="Better Data Analysis" /> Better Data Analysis</label>
+              </div>
+
+              <form action="https://formsubmit.co/axicweb@gmail.com" method="POST" id="real-form">
+                <input type="hidden" name="_next" value="https://yourwebsite.com/thankyou.html">
+                <input type="hidden" name="Full Name" id="f_name">
+                <input type="hidden" name="Phone Number" id="f_phone">
+                <input type="hidden" name="Email" id="f_email">
+                <input type="hidden" name="Position" id="f_q1">
+                <input type="hidden" name="Business Type" id="f_q2">
+                <input type="hidden" name="AI Background" id="f_q3">
+                <input type="hidden" name="Time-consuming part" id="f_q4">
+                <input type="hidden" name="Improvement Focus" id="f_q5">
+
+                <div class="step-actions">
+                  <button class="btn prev-step" data-prev="5" data-text="prev">Previous</button>
+                  <button type="button" class="btn" id="submit-final" data-text="submit">Submit</button>
+                </div>
+              </form>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 data-text="aboutTitle">About Us</h2>
+        <!-- corrected branding to use Axicweb (with 'x') -->
+        <p data-text="aboutText">Axicweb is your smart gateway to a fully connected digital world. We transform your vision into reality with sleek modern web designs, innovative AI solutions, and automation tools that make your business smoother, faster, and more efficient. We create websites, systems, and digital experiences that blend clarity with high performance — all crafted just for you!</p>
+      </div>
+    </section>
+
+    <!-- CONTACT CARDS -->
+    <section id="contact-cards" class="contact-cards-section">
+      <div class="container">
+        <h2 class="contact-title" data-text="contactTitle">Contact Us</h2>
+        <br>
+        <div class="cards-container">
+          <a href="mailto:axicweb@gmail.com" class="contact-card">
+            <div class="icon"><i class="fas fa-envelope"></i></div>
+            <h3 data-text="email">Email</h3>
+            <p>axicweb@gmail.com</p>
+          </a>
+
+          <a href="https://wa.me/96896440298" target="_blank" class="contact-card">
+            <div class="icon"><i class="fab fa-whatsapp"></i></div>
+            <h3 data-text="whatsapp">WhatsApp</h3>
+            <p>+968 9644 0298</p>
+          </a>
+
+          <a href="https://instagram.com/axicweb" target="_blank" class="contact-card">
+            <div class="icon"><i class="fab fa-instagram"></i></div>
+            <h3>Instagram</h3>
+            <p>@axicweb</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p data-text="footer">© 2025 Axicweb. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
